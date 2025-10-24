@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./inventario.ico" type="image/x-icon">
+    <link rel="stylesheet" href="main.css">
+    <script type="module" src="./js/app.js"></script>
+
+
+    <title>Inventario</title>
+</head>
+<body>
+
+    <div id="app">
+
+        <form>
+            
+            <div id="container">
+                    <label for="txtCod">
+                codigo: <input type="text" id="txtCod" placeholder="Ingresa el codigo"> </br></br>
+            </label>
+
+            <label for="txtNom">
+                nombre: <input type="text" id="txtNom" placeholder="Ingresa el nombre"> </br></br>
+            </label>
+
+            <label for="txtCant">
+                cantidad: <input type="number" id="txtCant" value="" placeholder="Ingresa la cantidad"> </br></br>
+            </label>
+
+            <label for="txtPre">
+                precio P/U: <input type="number" id="txtPre" value="" placeholder="Ingresa el precio"> </br></br>
+            </label>
+
+            </div>
+
+            <button type="button" id="btnAdd">Agregar Producto</button>
+
+            <button type="button" id="btnFind">Buscar por código</button>
+
+            <button type="button" id="btnDelete">Eliminar por código</button>
+
+            <button type="button" id="btnListText">Listar por texto</button>
+            
+            <button type="button" id="btnListInverso">Listado Inverso</button>
+
+            <button type="button" id="btnExtraerPrimero">Extraer el primero</button>
+
+            <button type="button" id="btnExtraerUltimo">Extraer el ultimo</button>
+
+            <button type="reset">Cancelar</button>
+        </form>
+
+    </div>
+    <h2>Producto Agregado</h2>
+    <div id="mensaje"></div>
+    <h2>Detalles</h2>
+    <div id="detalles"></div>
+    <h2>Lista de productos</h2>
+    <ol id="lista" style="display:none;"></ol>
+
+</body>
+</html>
